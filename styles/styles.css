@@ -43,7 +43,8 @@ h1{
 form{
     background-color: #ffffff;
     padding: 20px;
-    border-radius: 10px
+    border-radius: 10px;
+    margin-bottom: 80px;
 }
 
 fieldset{
@@ -57,6 +58,11 @@ legend{
     font-weight: 600;
     font-size: 18px;
     padding: 0 5px;
+}
+
+p{
+    margin-bottom: 15px;
+    font-weight: 500;
 }
 
 label{
@@ -84,4 +90,33 @@ input[type="color"]{
     width: 35px;
     height: 35px;
     padding: 1px;
+}
+
+input[id="name"]:invalid,
+input[id="age"]:invalid,
+input[id="email"]:invalid,
+select[id="state"]:invalid{
+    border-color: red;
+}
+
+input[id="name"]:valid,
+input[id="age"]:valid,
+input[id="email"]:valid,
+select[id="state"]:valid{
+    border-color: green;
+}
+
+button{
+    width: 100px;
+    height: 25px;
+    margin-top: 15px;
+    margin-left: 15px;
+    border: 1px solid #cccccc;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #d5d5d5;
 }
