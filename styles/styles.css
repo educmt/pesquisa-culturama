@@ -75,6 +75,7 @@ input, select, textarea{
     padding: 5px;
     border: 1px solid #cccccc;
     border-radius: 5px;
+    margin-bottom: 15px;
 }
 
 textarea{
@@ -84,6 +85,10 @@ textarea{
 input[type="radio"],
 input[type="checkbox"]{
     width: auto;
+}
+
+input #file-upload-button{
+    background-color: red;
 }
 
 input[type="color"]{
@@ -104,6 +109,34 @@ input[id="age"]:valid,
 input[id="email"]:valid,
 select[id="state"]:valid{
     border-color: green;
+}
+
+input[id="phoneNumber"]{
+    margin-bottom: 5px;
+}
+
+/* Estiliza botao de upload de imagem */
+input[id="photo"]{
+    display: none;
+}
+.custom-file-upload{
+    border: 2px dashed #ccc;
+    border-radius: 5px;
+    width: 149px;
+    font-weight: 600;
+    display: block;
+    padding: 12px 25px;
+    cursor: pointer;
+}
+.custom-file-upload:hover{
+    background-color: #ccc;
+}
+
+
+small{
+    display: inline-block;
+    color: #969494;
+    margin-bottom: 15px;
 }
 
 button{
